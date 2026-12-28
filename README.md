@@ -8,21 +8,21 @@
   <a href="https://www.youtube.com/@TestingClub"><strong>Testing Club</strong></a>
 </p>
 
-## About me
+## Quality engineering & AI evaluation
 
 <img src="./assets/terminal.svg" width="100%" alt="Software QA engineer with 4+ years in testing and lead of Testing Club.">
 
-I’m **Husni Tabaza**, a software QA engineer in Riyadh with **4+ years in testing**. I trace defects across web interfaces and APIs, automate regression checks with Java and Selenium, and build tools for testing Arabic interfaces.
+I’m **Husni Tabaza**, a software QA engineer based in Riyadh. I have **4+ years of experience** testing web applications and APIs, tracing failures from the user interface to the underlying data and turning recurring defects into automated regression tests.
 
-I also build experiments for **AI evaluation**. If a model answers a question correctly once, will it do so again? What happens when the same question is phrased differently in Arabic? I built [LearnAI](https://golearnai.vercel.app/) to help people explore questions like these.
+I built **[QATRA Engine](https://github.com/Husni-ux/qatra-engine)** to bring Arabic and right-to-left layout checks into Selenium test suites. I also lead **Testing Club**, where I created **[LearnAI](https://golearnai.vercel.app/)** to give Arabic-speaking engineers practical tools for evaluating model performance and making release decisions.
 
-<p dir="rtl" lang="ar">بنيت LearnAI عشان نجرّب الذكاء الاصطناعي بالعربي. جرّب تغيّر صياغة السؤال مع الحفاظ على معناه، وقارن الإجابات. هل ظلّت المعلومة صحيحة؟</p>
+<p dir="rtl" lang="ar">أركّز على جودة المنتجات العربية، من سلامة عرض المحتوى ثنائي الاتجاه إلى ثبات إجابات النماذج عند اختلاف الصياغة. وفي مجتمع Testing Club، أحوّل هذه التحديات إلى أدوات وتجارب يستطيع مهندسو الجودة تكرارها وقياس نتائجها.</p>
 
-## Projects & community
+## Selected work
 
 <a href="https://golearnai.vercel.app/"><img src="./assets/learnai.svg" width="100%" alt="Explore LearnAI, an interactive Arabic platform for learning and testing AI"></a>
 
-**[LearnAI](https://golearnai.vercel.app/)** is an Arabic learning platform I created through Testing Club. In the [AI testing track](https://golearnai.vercel.app/#/path/qa), you can adjust the threshold for escalating support tickets. See which urgent cases the model misses, compare precision and recall, then decide whether the model is ready for wider testing.
+**[LearnAI](https://golearnai.vercel.app/)** · In the [release decision lab](https://golearnai.vercel.app/#/path/qa), a model flags two urgent support tickets correctly but misses two others. At a 70% threshold, that gives **100% precision and 50% recall**. I designed the simulation so teams can compare the cost of missed escalations with the workload from false alarms.
 
 <a href="https://github.com/Husni-ux/qatra-engine"><img src="./assets/drop.svg" width="100%" alt="Explore QATRA Engine on GitHub"></a>
 
@@ -30,7 +30,7 @@ I also build experiments for **AI evaluation**. If a model answers a question co
 
 <a href="https://nebula-test-lab-lv1.vercel.app/"><img src="./assets/galaxy.svg" width="100%" alt="Open Nebula Test Lab in your browser"></a>
 
-**[Nebula Test Lab](https://nebula-test-lab-lv1.vercel.app/)** is a playground I built for hands-on practice. Search for a product, go to the next page, then check whether the first result changed. [See my Selenium test →](https://github.com/Husni-ux/TestNebulaDemoSelenium/blob/main/src/test/java/tests/NebulaTestLabScenariosTest.java)
+**[Nebula Test Lab](https://nebula-test-lab-lv1.vercel.app/)** · My [Java and JUnit 5 suite](https://github.com/Husni-ux/TestNebulaDemoSelenium) isolates API-backed search, map interactions and dynamic elements in separate page objects. The [pagination test](https://github.com/Husni-ux/TestNebulaDemoSelenium/blob/main/src/test/java/tests/NebulaTestLabScenariosTest.java) compares result IDs across pages to catch stale data after navigation.
 
 <a href="https://www.youtube.com/@TestingClub"><img src="./assets/club.svg" width="100%" alt="Watch Testing Club sessions on YouTube"></a>
 
