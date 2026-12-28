@@ -1,38 +1,50 @@
-<img src="./assets/husni.png" width="100%" alt="Husni Tabaza · Software QA Engineer based in Saudi Arabia">
+<img src="./assets/riyadh.svg" width="100%" alt="Husni Tabaza, Software QA Engineer in Riyadh. Demo case: Arabic is saved but English returns on reload.">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/husni-tabaza-%D8%AD%D9%8F%D8%B3%D9%86%D9%8A-%D8%B7%D8%A8%D8%A7%D8%B2%D9%87-a13b11176/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.youtube.com/@TestingClub"><strong>Testing Club on YouTube</strong></a> &nbsp; · &nbsp;
-  <a href="https://chat.whatsapp.com/BQ1xAdOAlDg3DwVgQwZ6hr?mode=hqrt1"><strong>Join on WhatsApp</strong></a>
+  <a href="https://www.linkedin.com/in/husni-tabaza"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Husni-ux/qatra-engine"><strong>QATRA Engine</strong></a> &nbsp; · &nbsp;
+  <a href="https://nebula-test-lab-lv1.vercel.app/"><strong>Nebula Lab</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.youtube.com/@TestingClub"><strong>Testing Club</strong></a>
 </p>
 
-## What happens after the click?
+## About me
 
-A green confirmation appears. Did the API save the change? Does it survive a refresh? Can someone using the Arabic interface complete the same task?
+<img src="./assets/terminal.svg" width="100%" alt="Software QA engineer with 4+ years in testing and lead of Testing Club.">
 
-I’m **Husni**, a software QA engineer with 4+ years in testing. I follow user journeys across the UI and API, investigate where they break, and turn repeatable checks into Java and Selenium tests.
+I’m **Husni**, a QA engineer based in Riyadh. In the example above, the app says it saved Arabic, but English comes back after a refresh. I’d check what the browser sent, what the API stored, and which setting the page loaded.
 
-<p dir="rtl" lang="ar">بهتم بتجربة المستخدم العربي، من ترتيب الحقول واتجاه الكتابة لحدّ ظهور النتيجة الصحيحة بعد حفظ البيانات.</p>
+<p dir="rtl" lang="ar">لو اخترت العربية ورجعت الصفحة للإنجليزية بعد التحديث، وين ضاع اختيارك؟ هون ببلّش شغلي.</p>
 
-## Tools I build for testers
+## Projects & community
 
-<a href="https://github.com/Husni-ux/qatra-engine"><img src="./assets/qatra.png" width="49%" alt="Explore QATRA Engine on GitHub"></a>
-<a href="https://nebula-test-lab-lv1.vercel.app/"><img src="./assets/nebula.png" width="49%" alt="Open the live Nebula Test Lab"></a>
+<a href="https://github.com/Husni-ux/qatra-engine"><img src="./assets/drop.svg" width="100%" alt="Explore QATRA Engine on GitHub"></a>
 
-**[QATRA Engine](https://github.com/Husni-ux/qatra-engine)** gives Arabic and right-to-left interfaces a place in automated testing. It combines RTL checks, adaptive waits and locator diagnostics so testers can investigate why a Selenium test failed.
+**[QATRA Engine](https://github.com/Husni-ux/qatra-engine)** is my Java and Selenium framework for Arabic and right-to-left interfaces. It helps testers check layout direction and diagnose why an element was hard to find.
 
-**[Nebula Test Lab](https://nebula-test-lab-lv1.vercel.app/)** is my practice playground for web testing. Try searching for a product, turn the page, then check whether the results actually changed. [See how I test pagination in Java →](https://github.com/Husni-ux/TestNebulaDemoSelenium/blob/main/src/test/java/tests/NebulaTestLabScenariosTest.java)
+<a href="https://nebula-test-lab-lv1.vercel.app/"><img src="./assets/galaxy.svg" width="100%" alt="Open Nebula Test Lab in your browser"></a>
 
-## Testing Club
+**[Nebula Test Lab](https://nebula-test-lab-lv1.vercel.app/)** is a playground I built for hands-on practice. Search for a product, go to the next page, then check whether the first result changed. [See my Selenium test →](https://github.com/Husni-ux/TestNebulaDemoSelenium/blob/main/src/test/java/tests/NebulaTestLabScenariosTest.java)
 
-I lead **Testing Club**, a community where testers share what they’re working on and learn through hands-on sessions. [Watch a session](https://www.youtube.com/@TestingClub) or [bring a testing question to the group](https://chat.whatsapp.com/BQ1xAdOAlDg3DwVgQwZ6hr?mode=hqrt1).
+<a href="https://www.youtube.com/@TestingClub"><img src="./assets/club.svg" width="100%" alt="Watch Testing Club sessions on YouTube"></a>
+
+I lead **Testing Club**, where we work through testing questions together. [Watch a session](https://www.youtube.com/@TestingClub) or [join the WhatsApp group](https://chat.whatsapp.com/BQ1xAdOAlDg3DwVgQwZ6hr?mode=hqrt1).
+
+## Testing toolkit
+
+<img src="./assets/stack.svg" width="100%" alt="Java, Selenium, Postman, Git, JavaScript and JUnit 5">
 
 <details>
-<summary><strong>My testing toolkit</strong></summary>
+<summary><strong>How I use these tools</strong></summary>
 
-- **Manual and integration testing** — exploratory sessions, end-to-end workflows and defect analysis
-- **API testing** — Postman, response validation and cross-checks against the UI
-- **Web automation** — Java, Selenium WebDriver, JUnit 5 and Maven
-- **Development** — JavaScript, Git and GitHub
+- **Exploratory testing** — follow a user journey, change one condition and isolate what breaks.
+- **Integration testing** — compare Postman responses with what the user sees.
+- **Automation** — turn repeatable checks into Java and Selenium tests with JUnit 5 and Maven.
+- **Collaboration** — share reproducible examples and review changes with Git and GitHub.
 
 </details>
+
+## GitHub activity
+
+<img src="./assets/city.svg" width="100%" alt="Seven active days with 16 contributions. May 17 was the busiest day with six.">
+
+Each building represents an active day. Each floor is one contribution. This snapshot covers **28 Dec 2025 – 28 Dec 2026** on my [public GitHub calendar](https://github.com/Husni-ux?tab=overview#year-link-2026).
