@@ -1,52 +1,38 @@
-# Hi, My name is Husni 👋
+<img src="./assets/husni.png" width="100%" alt="Husni Tabaza · Software QA Engineer based in Saudi Arabia">
 
-## Software QA Engineer | Manual + Integration Testing | Java/Selenium | API Testing
-
-- 🧪 QA Engineer focused on real-world testing (Manual + Integration)
-- 🔌 API Testing (Postman), end-to-end flows, and defect analysis
-- ⚙️ Building training labs & automation-ready projects
-- 🌍 Based in Saudi Arabia
-
-
-## 🚀 Nebula Test Lab
-**Nebula Test Lab** is a hands-on testing playground I created to help testers practice on realistic UI scenarios and improve automation skills.
-
-🔗 Live Demo: https://nebula-test-lab-lv1.vercel.app/
-
-
-
-## 👥 Testing Club Community
-I lead **Testing Club**, a community for QA testers to learn, share knowledge, and grow together through discussions, sessions, and practical learning.
-
-💬 Join the WhatsApp group:  
-https://chat.whatsapp.com/BQ1xAdOAlDg3DwVgQwZ6hr?mode=hqrt1
-
-📺 YouTube: https://www.youtube.com/@TestingClub
-
-
-## Skills
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" height="35" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/selenium/selenium-original.svg" height="35" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" height="35" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" height="35" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" height="35" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" height="35" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/husni-tabaza-%D8%AD%D9%8F%D8%B3%D9%86%D9%8A-%D8%B7%D8%A8%D8%A7%D8%B2%D9%87-a13b11176/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.youtube.com/@TestingClub"><strong>Testing Club on YouTube</strong></a> &nbsp; · &nbsp;
+  <a href="https://chat.whatsapp.com/BQ1xAdOAlDg3DwVgQwZ6hr?mode=hqrt1"><strong>Join on WhatsApp</strong></a>
 </p>
 
+## What happens after the click?
 
-## Socials
-<p align="left">
-  <a href="https://www.linkedin.com/in/husni-tabaza-%D8%AD%D9%8F%D8%B3%D9%86%D9%8A-%D8%B7%D8%A8%D8%A7%D8%B2%D9%87-a13b11176/" target="_blank">
-    <img src="https://img.icons8.com/color/48/linkedin.png" height="34"/>
-  </a>
-  <a href="https://www.youtube.com/@TestingClub" target="_blank">
-    <img src="https://img.icons8.com/color/48/youtube-play.png" height="34"/>
-  </a>
-  <a href="https://www.husnitabazah.com/" target="_blank">
-    <img src="https://img.icons8.com/fluency/48/domain.png" height="34"/>
-  </a>
-  <a href="https://github.com/Husni-ux" target="_blank">
-    <img src="https://img.icons8.com/ios-filled/50/000000/github.png" height="34"/>
-  </a>
-</p>
+A green confirmation appears. Did the API save the change? Does it survive a refresh? Can someone using the Arabic interface complete the same task?
+
+I’m **Husni**, a software QA engineer with 4+ years in testing. I follow user journeys across the UI and API, investigate where they break, and turn repeatable checks into Java and Selenium tests.
+
+<p dir="rtl" lang="ar">بهتم بتجربة المستخدم العربي، من ترتيب الحقول واتجاه الكتابة لحدّ ظهور النتيجة الصحيحة بعد حفظ البيانات.</p>
+
+## Tools I build for testers
+
+<a href="https://github.com/Husni-ux/qatra-engine"><img src="./assets/qatra.png" width="49%" alt="Explore QATRA Engine on GitHub"></a>
+<a href="https://nebula-test-lab-lv1.vercel.app/"><img src="./assets/nebula.png" width="49%" alt="Open the live Nebula Test Lab"></a>
+
+**[QATRA Engine](https://github.com/Husni-ux/qatra-engine)** gives Arabic and right-to-left interfaces a place in automated testing. It combines RTL checks, adaptive waits and locator diagnostics so testers can investigate why a Selenium test failed.
+
+**[Nebula Test Lab](https://nebula-test-lab-lv1.vercel.app/)** is my practice playground for web testing. Try searching for a product, turn the page, then check whether the results actually changed. [See how I test pagination in Java →](https://github.com/Husni-ux/TestNebulaDemoSelenium/blob/main/src/test/java/tests/NebulaTestLabScenariosTest.java)
+
+## Testing Club
+
+I lead **Testing Club**, a community where testers share what they’re working on and learn through hands-on sessions. [Watch a session](https://www.youtube.com/@TestingClub) or [bring a testing question to the group](https://chat.whatsapp.com/BQ1xAdOAlDg3DwVgQwZ6hr?mode=hqrt1).
+
+<details>
+<summary><strong>My testing toolkit</strong></summary>
+
+- **Manual and integration testing** — exploratory sessions, end-to-end workflows and defect analysis
+- **API testing** — Postman, response validation and cross-checks against the UI
+- **Web automation** — Java, Selenium WebDriver, JUnit 5 and Maven
+- **Development** — JavaScript, Git and GitHub
+
+</details>
