@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/husni-tabaza"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://golearnai.vercel.app/"><strong>LearnAI</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/Husni-ux/qatra-engine"><strong>QATRA Engine</strong></a> &nbsp; · &nbsp;
   <a href="https://nebula-test-lab-lv1.vercel.app/"><strong>Nebula Lab</strong></a> &nbsp; · &nbsp;
   <a href="https://www.youtube.com/@TestingClub"><strong>Testing Club</strong></a>
@@ -11,11 +12,17 @@
 
 <img src="./assets/terminal.svg" width="100%" alt="Software QA engineer with 4+ years in testing and lead of Testing Club.">
 
-I’m **Husni**, a QA engineer based in Riyadh. In the example above, the app says it saved Arabic, but English comes back after a refresh. I’d check what the browser sent, what the API stored, and which setting the page loaded.
+I’m **Husni Tabaza**, a software QA engineer in Riyadh with **4+ years in testing**. I trace defects across web interfaces and APIs, automate regression checks with Java and Selenium, and build tools for testing Arabic interfaces.
 
-<p dir="rtl" lang="ar">لو اخترت العربية ورجعت الصفحة للإنجليزية بعد التحديث، وين ضاع اختيارك؟ هون ببلّش شغلي.</p>
+I also build experiments for **AI evaluation**. If a model answers a question correctly once, will it do so again? What happens when the same question is phrased differently in Arabic? I built [LearnAI](https://golearnai.vercel.app/) to help people explore questions like these.
+
+<p dir="rtl" lang="ar">بنيت LearnAI عشان نجرّب الذكاء الاصطناعي بالعربي. جرّب تغيّر صياغة السؤال مع الحفاظ على معناه، وقارن الإجابات. هل ظلّت المعلومة صحيحة؟</p>
 
 ## Projects & community
+
+<a href="https://golearnai.vercel.app/"><img src="./assets/learnai.svg" width="100%" alt="Explore LearnAI, an interactive Arabic platform for learning and testing AI"></a>
+
+**[LearnAI](https://golearnai.vercel.app/)** is an Arabic learning platform I created through Testing Club. In the [AI testing track](https://golearnai.vercel.app/#/path/qa), you can adjust the threshold for escalating support tickets. See which urgent cases the model misses, compare precision and recall, then decide whether the model is ready for wider testing.
 
 <a href="https://github.com/Husni-ux/qatra-engine"><img src="./assets/drop.svg" width="100%" alt="Explore QATRA Engine on GitHub"></a>
 
@@ -29,7 +36,12 @@ I’m **Husni**, a QA engineer based in Riyadh. In the example above, the app sa
 
 I lead **Testing Club**, where we work through testing questions together. [Watch a session](https://www.youtube.com/@TestingClub) or [join the WhatsApp group](https://chat.whatsapp.com/BQ1xAdOAlDg3DwVgQwZ6hr?mode=hqrt1).
 
-## Testing toolkit
+## QA & AI skills
+
+- **AI evaluation** — design repeatable comparisons, define scoring rubrics for open-ended answers and check for order bias.
+- **Model quality** — compare precision and recall, check confidence calibration and look for errors hidden by aggregate scores.
+- **Arabic and RTL testing** — verify layout direction, mixed-language content and language preferences across sessions.
+- **Web and API testing** — investigate integration failures and automate regression scenarios with Java, Selenium and JUnit 5.
 
 <img src="./assets/stack.svg" width="100%" alt="Java, Selenium, Postman, Git, JavaScript and JUnit 5">
 
@@ -45,6 +57,6 @@ I lead **Testing Club**, where we work through testing questions together. [Watc
 
 ## GitHub activity
 
-<img src="./assets/city.svg" width="100%" alt="Seven active days with 16 contributions. May 17 was the busiest day with six.">
+<img src="./assets/city.svg" width="100%" alt="Contribution city showing my latest active days and the past year’s total">
 
-Each building represents an active day. Each floor is one contribution. This snapshot covers **28 Dec 2025 – 28 Dec 2026** on my [public GitHub calendar](https://github.com/Husni-ux?tab=overview#year-link-2026).
+Each tower represents one of my seven most recent active days in the past year. The number above it is the contribution count. [GitHub Actions](https://github.com/Husni-ux/Husni-ux/actions/workflows/city.yml) checks the calendar daily and redraws the skyline when the data changes.
